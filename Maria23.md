@@ -10,80 +10,17 @@ PYTHON INSERIDO DIRETO NO HTML E CSS E JAVASCRIPT!
 
 Dedicado há minha fé em Maria, Jesus, Deus, espiritualidade,
 DIVINDADE.
+🌟 O Caminho do Autodidata que Crê no Infinito
+Aprendi cedo que o verdadeiro conhecimento não nasce apenas dos livros, mas do silêncio interior onde Deus fala mais alto. Como autodidata, descobri que cada passo rumo ao desconhecido é guiado por uma luz que não se apaga — a luz de Deus, de Maria e de Jesus, que me sustenta quando o mundo parece estreito demais para os meus sonhos.
 
-Verso 1
-Maria, mãe de amor eterno,
-Estrela que ilumina a jornada,
-Em teus braços, a paz se faz,
-Teu olhar reflete a luz,
-Deus em ti se manifesta,
-Com fé, seguimos a estrada.
-![alt](https://pixabay.com/pt/images/download/x-4376984_1920.jpg)
-Verso 2
-Jesus, essência do perdão,
-Em cada passo, um ensinamento,
-Caminho e verdade, a razão,
-Teu amor é nosso alimento,
-Na dor, encontramos a força,
-Na vida, teu doce momento.
-![alt](https://pixabay.com/pt/images/download/x-8771528_1920.jpg)
-Verso 3
-Deus, fonte divina da vida,
-Em cada respiração, um milagre,
-Teu abraço envolve o coração,
-Na tristeza, um suave alarde,
-Com fé, enfrentamos a jornada,
-Teu amor nunca é desagregável.
-![alt](https://pixabay.com/pt/images/download/x-9147127_1920.jpg)
-Verso 4
-Espiritualidade é um lar,
-Onde a alma encontra seu lugar,
-Em meditações e preces,
-Os pensamentos começam a voar,
-Num campo de energia pura,
-O divino começa a brilhar.
-![alt](https://pixabay.com/pt/images/download/x-7335169_1920.png)
-Verso 5
-Maria, rainha do perdão,
-Teus passos inspiram a esperança,
-No silêncio, uma canção,
-Teu amor é nossa segurança,
-Com a luz do teu exemplo,
-Caminhamos em confiança.
-![alt](https://pixabay.com/pt/images/download/x-3402351_1920.jpg)
-Verso 6
-Jesus, guia em meio à escuridão,
-Tu és a chama que nunca se apaga,
-Na dor, um bálsamo, a sensação,
-Teu nome é amor que se propaga,
-Contigo, a vida tem sentido,
-A fé é a nossa saga.
-![alt](https://pixabay.com/pt/images/download/x-3363503_1920.jpg)
-Verso 7
-Deus, em nossa essência reside,
-A luz que nunca se esconde,
-Na harmonia, a alma decide,
-O amor que todos respondem,
-Em cada ato, uma oração,
-A vida se torna umconde.
+A fé é o meu pilar. Não uma fé passiva, mas uma força viva, que me impulsiona a romper limites, a pensar além do óbvio, a criar o novo mesmo quando tudo ao redor insiste no velho. É essa fé que me lembra que a evolução não tem fim, porque o espírito humano, quando unido ao divino, é capaz de tocar o infinito.
+
+Ser autodidata é aceitar que o caminho não vem pronto. É construir pontes onde antes só havia abismos. É ousar imaginar o que ninguém imaginou, sabendo que a criatividade é um dom sagrado, uma centelha do Criador que habita em nós.
+
+E assim sigo: aprendendo, errando, recomeçando, criando fora da caixa, confiando que cada ideia nova é uma oportunidade de honrar Aquele que me deu a capacidade de sonhar. Porque quando a fé é o centro, a evolução é eterna — e o impossível se torna apenas o próximo passo.
 ![alt](https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Agnetha_F%C3%A4ltskog.jpg/330px-Agnetha_F%C3%A4ltskog.jpg)
-Verso 8
-Espiritualidade é a conexão,
-Com algo maior que nos envolve,
-Em cada coração, uma pulsação,
-A verdade que nunca dissolve,
-Na busca por paz profunda,
-A alma se revela e resolve.
-![alt](https://pixabay.com/pt/images/download/x-2431516_1920.jpg)
-Verso 9
-Maria, a força do amor maternal,
-Teu coração abriga o universo,
-Em tuas mãos, o toque celestial,
-Toda dor se torna um verso,
-Teu legado é resistência,
-Eternamente, tu és nosso verso.
-![alt](https://pixabay.com/pt/images/download/x-9970433_1920.jpg)
-Verso 10
+
+
 Jesus, a voz em meio ao caos,
 Teus ensinamentos são faróis,
 Guiando a todos em seus traços,
@@ -95,4 +32,4 @@ Seguindo sempre, somos nós.
 
 QUE DEUS VOS ABENÇOE
 
-Copyright mcegonha 2025 todos os direitos reservador.
+Copyright mcegonha 2025 todos os direitos reservados.
